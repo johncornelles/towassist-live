@@ -1,0 +1,8 @@
+{
+  "name": "TowAssist Live",
+  "description": "A futuristic, voice-activated towing dispatch demo using Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
